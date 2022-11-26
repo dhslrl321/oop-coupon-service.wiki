@@ -1,4 +1,4 @@
-> project root dir 의 [api-spec.yml](https://github.com/karrotrecruit/karrotpay-369-69326049003-75135204003/blob/main/api-spec.yml) 를 복사하고 [swagger editor](https://editor-next.swagger.io) 에서 확인한다면 interactive ui 환경의 API spec 을 확인할 수 있습니다.
+> project root dir 의 [api-spec.yml](https://github.com/dhslrl321/oop-coupon-service/blob/main/api-spec.yml) 를 복사하고 [swagger editor](https://editor-next.swagger.io) 에서 확인한다면 interactive ui 환경의 API spec 을 확인할 수 있습니다.
 
 # API 에 대한 전반적인 설계를 기술합니다.
 
